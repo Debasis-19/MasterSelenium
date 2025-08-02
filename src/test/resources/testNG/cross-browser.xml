@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Cross Browser Test Execution" parallel="tests" thread-count="2">
+    <test name="Registration Test - Firefox">
+        <parameter name="browserName" value="Firefox"/>
+        <classes>
+            <class name="tests.AppTests.RegistrationTest"/>
+        </classes>
+    </test>
+    <test name="Registration Test - Chrome">
+        <parameter name="browserName" value="Chrome"/>
+        <classes>
+            <class name="tests.AppTests.RegistrationTest"/>
+        </classes>
+    </test>
+</suite>

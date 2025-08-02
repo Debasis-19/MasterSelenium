@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="tests" thread-count="2">
+    <test name="D:/Selenium/MasterSelenium">
+        <classes>
+            <class name="tests.PracticeTests.MultiWindowTest">
+                <parameter name="appURL" value="https://codenboxautomationlab.com/practice/"/>
+            </class>
+        </classes>
+    </test>
+    <test name="Book Appointment Test">
+        <parameter name="baseURL" value="https://codenboxautomationlab.com/about/booking/"/>
+        <classes>
+            <class name="tests.PracticeTests.BookAppointmentTest"/>
+        </classes>
+    </test>
+</suite>
